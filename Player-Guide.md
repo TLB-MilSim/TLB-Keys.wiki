@@ -117,6 +117,10 @@ keys fit.
 | **Give ownership to** | Hands the vehicle and its squad to a player standing nearby. | Keys are not handed over with it: pass those separately. |
 | **Release vehicle** | No keys, no owner, unlocked, as if nobody had locked it. | Keys cut for it keep the old code and fit nothing. |
 
+*Name vehicle* opens a text box, and the name follows every key cut for it:
+
+<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/name-vehicle.jpg" alt="Name this vehicle: M1165A1 GMV (SAG-2/Mk19/M240)" width="640">
+
 ## Your own keys
 
 <img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/my-keys-menu.jpg" alt="The player's own Vehicle Keys menu listing a master key, a cut vehicle key and a key fob" width="820">
@@ -153,6 +157,8 @@ From then on the fob opens that vehicle like a key, and:
 One fob can be programmed to several vehicles: program it at each of them.
 
 ## Key bindings and key slots
+
+<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/key-bindings.png" alt="Controls, Configure Addons, TLB Keys: lock/unlock nearest vehicle and three key slots" width="820">
 
 Bind these under *Options → Controls → Configure Addons → TLB Keys*. They start
 **unbound**, so they never steal a key you already use.
@@ -205,6 +211,8 @@ they only come from modules, Zeus or a crate.
 
 ## Lockpicking and hotwiring
 
+<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/pick-lock.jpg" alt="Vehicle Keys, Pick lock, With Lock Pick Kit on a locked vehicle" width="820">
+
 No key? Locks can be picked, if the server allows it and the vehicle is
 pickable. You need a picking tool:
 
@@ -232,10 +240,14 @@ like any unlocked vehicle.
 
 ### Hotwiring from the driver's seat
 
+<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/hotwire.jpg" alt="Vehicle Keys, Hotwire from the driver's seat" width="820">
+
 An unlocked vehicle whose keys you do not have is a different problem: there is
 no lock left to pick, and the engine still will not start. Sit in the driver's
 seat and use *Vehicle Keys → Hotwire* (ACE self-interaction). After about
 25 seconds it starts without a key, until someone with a key locks it again.
+
+<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/hotwire-progress.png" alt="Hotwiring... Time left: 23s" width="820">
 
 That is how you drive off in a vehicle you found open, or one a team mate
 unlocked for you and then left.

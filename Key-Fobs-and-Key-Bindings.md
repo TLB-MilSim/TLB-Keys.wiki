@@ -23,6 +23,8 @@ One fob can be programmed to several vehicles: program it at each of them.
 
 ## Key bindings and key slots
 
+<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/key-bindings.png" alt="Controls, Configure Addons, TLB Keys: lock/unlock nearest vehicle and three key slots" width="820">
+
 Bind these under *Options → Controls → Configure Addons → TLB Keys*. They start
 **unbound**, so they never steal a key you already use.
 
