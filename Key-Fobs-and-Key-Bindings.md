@@ -4,7 +4,7 @@ Two ways to lock a vehicle without walking into the ACE menu: a key fob that wor
 
 ## Key fobs
 
-<img src="https://raw.githubusercontent.com/wiki/TLB-MilSim/TLB-Keys/images/program-a-fob.jpg" alt="Manage keys, Cut keys, Program Key Fob (blank)" width="820">
+<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/program-a-fob.jpg" alt="Manage keys, Cut keys, Program Key Fob (blank)" width="820">
 
 A fob is its own item, blank until you program it.
 

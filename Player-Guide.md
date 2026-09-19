@@ -43,9 +43,9 @@ those keys around or using them faster.
 
 ## The keys
 
-<img src="https://raw.githubusercontent.com/wiki/TLB-MilSim/TLB-Keys/images/keys-in-the-arsenal.jpg" alt="Key Fob, Master Key (BLUFOR) and Vehicle Key (BLUFOR) in a crate" width="820">
+<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/keys-in-the-arsenal.jpg" alt="Key Fob, Master Key (BLUFOR) and Vehicle Key (BLUFOR) in a crate" width="820">
 
-<img src="https://raw.githubusercontent.com/wiki/TLB-MilSim/TLB-Keys/images/items.png" alt="The key items" width="820">
+<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/items.png" alt="The key items" width="820">
 
 | Item | What it opens |
 | --- | --- |
@@ -68,7 +68,7 @@ A few things worth knowing:
 
 ## Locking a vehicle for the first time
 
-<img src="https://raw.githubusercontent.com/wiki/TLB-MilSim/TLB-Keys/images/lock-a-vehicle.jpg" alt="Lock for BLUFOR, Lock for my squad, Lock to my key and Check lock" width="820">
+<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/lock-a-vehicle.jpg" alt="Lock for BLUFOR, Lock for my squad, Lock to my key and Check lock" width="820">
 
 Walk up to a vehicle nobody has locked and open *Vehicle Keys*:
 
@@ -102,7 +102,7 @@ server sets it. From a seat, and with a fob, it is always instant.
 
 ## Managing a vehicle
 
-<img src="https://raw.githubusercontent.com/wiki/TLB-MilSim/TLB-Keys/images/manage-keys.jpg" alt="Manage keys: Opens for, Cut keys, Change locks, Name vehicle, Release vehicle" width="820">
+<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/manage-keys.jpg" alt="Manage keys: Opens for, Cut keys, Change locks, Name vehicle, Release vehicle" width="820">
 
 The owner gets *Vehicle Keys → Manage keys*, and so does anyone with a master
 key. Your server may extend it to the owner's squad leader, or to anyone whose
@@ -119,7 +119,7 @@ keys fit.
 
 ## Your own keys
 
-<img src="https://raw.githubusercontent.com/wiki/TLB-MilSim/TLB-Keys/images/my-keys-menu.jpg" alt="The player's own Vehicle Keys menu listing a master key, a cut vehicle key and a key fob" width="820">
+<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/my-keys-menu.jpg" alt="The player's own Vehicle Keys menu listing a master key, a cut vehicle key and a key fob" width="820">
 
 ACE self-interaction → *Vehicle Keys* lists every key you carry.
 
@@ -135,7 +135,7 @@ its vehicles in range, right under its own entry.
 
 ## Key fobs
 
-<img src="https://raw.githubusercontent.com/wiki/TLB-MilSim/TLB-Keys/images/program-a-fob.jpg" alt="Manage keys, Cut keys, Program Key Fob (blank)" width="820">
+<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/program-a-fob.jpg" alt="Manage keys, Cut keys, Program Key Fob (blank)" width="820">
 
 A fob is its own item, blank until you program it.
 
@@ -180,7 +180,7 @@ the wrong vehicle.
 
 ## Handing keys to other players
 
-<img src="https://raw.githubusercontent.com/wiki/TLB-MilSim/TLB-Keys/images/hand-over-key.jpg" alt="Hand over key on another player, listing the keys carried" width="820">
+<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/hand-over-key.jpg" alt="Hand over key on another player, listing the keys carried" width="820">
 
 Look at the other player, open ACE interaction, choose **Hand over key**, then
 the key. It goes straight into their inventory, or on the ground at their feet
