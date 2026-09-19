@@ -17,5 +17,8 @@
 **Developers**
 - [How It Works](How-It-Works)
 
+**Releases**
+- [Changelog](Changelog)
+
 ---
 [Repository](https://github.com/TLB-MilSim/TLB-Keys)

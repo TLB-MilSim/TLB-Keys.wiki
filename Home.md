@@ -30,6 +30,7 @@ players manage in the field, from the ACE interaction menu or a key binding.
 | **[Settings](Settings)** | Every CBA setting, its default and what it changes. |
 | **[Troubleshooting](Troubleshooting)** | "My key does not fit", and the rest of the usual questions. |
 | **[How It Works](How-It-Works)** | For developers: how keys carry their cut, how access is decided. |
+| **[Changelog](Changelog)** | What changed in each version. |
 
 ## The three ways to lock a vehicle
 
