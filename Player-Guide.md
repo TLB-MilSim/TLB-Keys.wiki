@@ -53,7 +53,7 @@ those keys around or using them faster.
 | **Key Fob**, blank | Nothing, until it is programmed at a vehicle. |
 | **Key Fob**, programmed | The vehicles it was programmed to, up close or from a distance. |
 
-<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/keys-in-the-arsenal.png" alt="The ACE Arsenal list: Key Fob, master keys and vehicle keys for each side">
+<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/arsenal-keys.png" alt="The ACE Arsenal list: Key Fob, master keys and vehicle keys for each side">
 
 A few things worth knowing:
 
@@ -68,7 +68,7 @@ A few things worth knowing:
 
 ## Locking a vehicle for the first time
 
-<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/lock-a-vehicle.jpg" alt="Lock for BLUFOR, Lock for my squad, Lock to my key and Check lock">
+<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/lock-vehicle-menu.png" alt="Lock for BLUFOR, Lock for my squad, Lock to my key and Check lock">
 
 Walk up to a vehicle nobody has locked and open *Vehicle Keys*:
 
@@ -102,7 +102,7 @@ server sets it. From a seat, and with a fob, it is always instant.
 
 ## Managing a vehicle
 
-<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/manage-keys.jpg" alt="Manage keys: Opens for, Cut keys, Change locks, Name vehicle, Release vehicle">
+<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/manage-keys-menu.png" alt="Manage keys: Opens for, Cut keys, Change locks, Name vehicle, Release vehicle">
 
 The owner gets *Vehicle Keys → Manage keys*, and so does anyone with a master
 key. Your server may extend it to the owner's squad leader, or to anyone whose
@@ -119,11 +119,11 @@ keys fit.
 
 *Name vehicle* opens a text box, and the name follows every key cut for it:
 
-<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/name-vehicle.jpg" alt="Name this vehicle: M1165A1 GMV (SAG-2/Mk19/M240)">
+<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/name-vehicle-dialog.png" alt="Name this vehicle: M1165A1 GMV (SAG-2/Mk19/M240)">
 
 ## Your own keys
 
-<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/my-keys-menu.jpg" alt="The player's Vehicle Keys menu: two programmed fobs in key slots, a master key and a blank vehicle key">
+<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/own-keys-menu.png" alt="The player's Vehicle Keys menu: two programmed fobs in key slots, a master key and a blank vehicle key">
 
 ACE self-interaction → *Vehicle Keys* lists every key you carry.
 
@@ -139,7 +139,7 @@ its vehicles in range, right under its own entry.
 
 ## Key fobs
 
-<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/program-a-fob.jpg" alt="Manage keys, Cut keys, Program Key Fob (blank)">
+<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/program-fob-menu.png" alt="Manage keys, Cut keys, Program Key Fob (blank)">
 
 A fob is its own item, blank until you program it.
 
@@ -158,7 +158,7 @@ One fob can be programmed to several vehicles: program it at each of them.
 
 ## Key bindings and key slots
 
-<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/key-bindings.png" alt="Controls, Configure Addons, TLB Keys: lock/unlock nearest vehicle and three key slots">
+<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/key-bindings-screen.png" alt="Controls, Configure Addons, TLB Keys: lock/unlock nearest vehicle and three key slots">
 
 Bind these under *Options → Controls → Configure Addons → TLB Keys*. They start
 **unbound**, so they never steal a key you already use.
@@ -186,7 +186,7 @@ the wrong vehicle.
 
 ## Handing keys to other players
 
-<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/hand-over-key.jpg" alt="Hand over key on another player, listing the keys carried">
+<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/handover-menu.png" alt="Hand over key on another player, listing the keys carried">
 
 Look at the other player, open ACE interaction, choose **Hand over key**, then
 the key. It goes straight into their inventory, or on the ground at their feet
@@ -211,7 +211,7 @@ they only come from modules, Zeus or a crate.
 
 ## Lockpicking and hotwiring
 
-<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/pick-lock.jpg" alt="Vehicle Keys, Pick lock, With Lock Pick Kit on a locked vehicle">
+<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/lockpick-menu.png" alt="Vehicle Keys, Pick lock, With Lock Pick Kit on a locked vehicle">
 
 No key? Locks can be picked, if the server allows it and the vehicle is
 pickable. You need a picking tool:
@@ -240,14 +240,14 @@ like any unlocked vehicle.
 
 ### Hotwiring from the driver's seat
 
-<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/hotwire.jpg" alt="Vehicle Keys, Hotwire from the driver's seat">
+<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/hotwire-menu.png" alt="Vehicle Keys, Hotwire from the driver's seat">
 
 An unlocked vehicle whose keys you do not have is a different problem: there is
 no lock left to pick, and the engine still will not start. Sit in the driver's
 seat and use *Vehicle Keys → Hotwire* (ACE self-interaction). After about
 25 seconds it starts without a key, until someone with a key locks it again.
 
-<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/hotwire-progress.png" alt="Hotwiring... Time left: 23s">
+<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/hotwire-bar.png" alt="Hotwiring... Time left: 23s">
 
 That is how you drive off in a vehicle you found open, or one a team mate
 unlocked for you and then left.
