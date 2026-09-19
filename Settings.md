@@ -9,7 +9,7 @@ defaults, so check them after updating the mod.
 The *Variable* column is the CBA setting name, for `cba_settings.sqf` and mission
 settings files.
 
-<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/settings.png" alt="Addon Options, TLB Keys: the General, Key bindings and Key fobs settings" width="820">
+<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/settings.png" alt="Addon Options, TLB Keys: the General, Key bindings and Key fobs settings">
 
 - [General](#general)
 - [Locking a vehicle](#locking-a-vehicle)

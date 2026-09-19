@@ -4,7 +4,7 @@ Two ways to lock a vehicle without walking into the ACE menu: a key fob that wor
 
 ## Key fobs
 
-<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/program-a-fob.jpg" alt="Manage keys, Cut keys, Program Key Fob (blank)" width="820">
+<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/program-a-fob.jpg" alt="Manage keys, Cut keys, Program Key Fob (blank)">
 
 A fob is its own item, blank until you program it.
 
@@ -23,7 +23,7 @@ One fob can be programmed to several vehicles: program it at each of them.
 
 ## Key bindings and key slots
 
-<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/key-bindings.png" alt="Controls, Configure Addons, TLB Keys: lock/unlock nearest vehicle and three key slots" width="820">
+<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/key-bindings.png" alt="Controls, Configure Addons, TLB Keys: lock/unlock nearest vehicle and three key slots">
 
 Bind these under *Options → Controls → Configure Addons → TLB Keys*. They start
 **unbound**, so they never steal a key you already use.
