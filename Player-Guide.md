@@ -43,9 +43,9 @@ those keys around or using them faster.
 
 ## The keys
 
-<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/keys-in-the-arsenal.png" alt="The ACE Arsenal list: Key Fob, master keys and vehicle keys for each side">
-
 <img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/items.png" alt="The key items">
+
+<img src="https://raw.githubusercontent.com/TLB-MilSim/TLB-Keys/main/docs/images/keys-in-the-arsenal.png" alt="The ACE Arsenal list: Key Fob, master keys and vehicle keys for each side">
 
 | Item | What it opens |
 | --- | --- |
